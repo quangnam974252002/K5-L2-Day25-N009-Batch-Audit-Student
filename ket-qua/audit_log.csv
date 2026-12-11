@@ -1,0 +1,33 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s01f29,p5,Car,2,P2,Y,E7,nang,batch,Y,box lech ngang so voi cum diem xe (~+0.4 -0.4 m)
+lo1,s01f59,p1,Cyclist,2,P2,Y,E7,nang,batch,Y,cyclist lech ngang cung chieu voi Car xac nhan L-XY
+lo1,s03f21,p10,Car,2,P2,Y,E7,nang,batch,Y,box dich ra khoi than xe xac nhan loi ca lo L-XY
+lo1,s03f49,p2,Car,2,P2,Y,E6,chinh,box,Y,box ma diem thap o ria duong da xoa trong lo1_fixed
+lo1,s04f15,p2,Car,3,P3,Y,OK,,batch,Y,xac minh sau sua lo1_fixed: box om sat cum diem LiDAR
+lo1,s05f10,p3,Cyclist,3,P3,Y,OK,,batch,Y,xac minh sau sua lo1_fixed: het lech ngang
+lo2,s01f41,p1,Car,2,P2,Y,OK,,batch,N,soi ngau nhien lo2: box khop LiDAR va camera
+lo2,s02f14,p3,Cyclist,2,P2,Y,OK,,batch,N,huong va kich thuoc hop ly khong co loi ca lo
+lo2,s04f32,p2,Car,3,P3,Y,OK,,batch,Y,xac minh lo2_fixed: giu on dinh L-NONE
+lo2,s05f28,p5,Pedestrian,3,P3,Y,OK,,batch,Y,xac minh lo2_fixed: khong phat sinh loi moi
+lo3,s03f14,p17,Cyclist,2,P3,Y,E1,nang,batch,Y,camera xac nhan dau xe may quay nguoc 180 deg (yaw 192.7->13.8)
+lo3,s03f14,p25,Cyclist,2,P3,Y,E1,nang,batch,Y,camera xac nhan quay nguoc 180 deg (yaw 187.0->10.9)
+lo3,s03f45,p2,Cyclist,2,P3,Y,E1,nang,batch,Y,camera xac nhan 3/3 Cyclist nguoc huong chot L-YAW
+lo3,s01f33,p4,Car,2,P3,Y,E6,chinh,box,Y,box ma score thap da loai trong lo3_fixed
+lo3,s05f12,p2,Cyclist,3,P4,Y,OK,,batch,Y,xac minh sau sua lo3_fixed: huong Cyclist khop camera
+lo3,s05f24,p1,Car,3,P4,Y,OK,,batch,Y,xac minh sau sua lo3_fixed: Car giu nguyen chinh xac
+lo4,s03f52,p42,Car,2,P3,Y,E3,nang,batch,Y,Car bi thu nho 3.41x1.54x1.31 m diem LiDAR tran ngoai
+lo4,s04f07,p9,Car,2,P3,Y,E3,nang,batch,Y,Car bi thu nho 3.42x1.48x1.29 m xac nhan L-SIZE
+lo4,s03f52,p3,Car,2,P3,Y,E3,nang,batch,Y,3/3 Car bi bóp kich thuoc ~0.85x chot L-SIZE
+lo4,s02f06,p5,Car,2,P3,Y,E4,chinh,box,Y,xe khach lon gan nham Car da doi sang Bus
+lo4,s04f27,p4,Car,3,P4,Y,OK,,batch,Y,xac minh sau sua lo4_fixed: kich thuoc om sat than xe
+lo4,s05f09,p2,Car,3,P4,Y,OK,,batch,Y,xac minh sau sua lo4_fixed: het co E3
+lo5,s01f40,p2,Car,2,P4,Y,OK,,batch,N,soi ngau nhien lo5: Car bam mat dat khong co loi ca lo
+lo5,s03f18,p5,Cyclist,2,P4,Y,OK,,batch,N,huong va vi tri Cyclist khop camera
+lo5,s04f22,p3,Car,3,P1,Y,OK,,batch,Y,xac minh lo5_fixed: da loc sach box ma
+lo5,s05f19,p4,Cyclist,3,P1,Y,OK,,batch,Y,xac minh lo5_fixed: khong co loi ca lo
+lo6,s01f43,p10,Car,2,P1,Y,E2,nang,batch,Y,view ben day box -1.29 m bay cao +0.53 m tren mat dat
+lo6,s01f43,p11,Car,2,P1,Y,E2,nang,batch,Y,view ben day box -1.21 m bay cao +0.58 m xac nhan L-Z
+lo6,s01f43,p19,Car,2,P1,Y,E2,nang,batch,Y,3/3 box lo lung +0.52..+0.58 m chot loi ca lo L-Z
+lo6,s01f56,p4,Cyclist,2,P1,Y,E2,nang,batch,Y,Cyclist cung bay cao +0.55 m xac nhan L-Z toan lo
+lo6,s03f57,p2,Car,3,P2,Y,OK,,batch,Y,xac minh sau sua lo6_fixed: day box sat mat duong
+lo6,s04f39,p3,Cyclist,3,P2,Y,OK,,batch,Y,xac minh sau sua lo6_fixed: het lo lung L-NONE
