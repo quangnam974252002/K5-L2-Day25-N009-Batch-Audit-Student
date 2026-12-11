@@ -11,10 +11,10 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| 2A202603111 | Phạm Quang Nam | P1 | Phụ trách QC |
-| 2A202603151 | Trần Đức Hải | P2 | Phụ trách nhật ký |
-| 2A202603071 | Đào Vũ Ngọc Anh | P3 | Phụ trách script |
-| 2A202603053 | Nguyễn Sơn Tùng | P4 | Phụ trách hướng dẫn |
+| 202603111 | Phạm Quang Nam | P1 | Phụ trách QC |
+| 202603151 | Trần Đức Hải | P2 | Phụ trách nhật ký |
+| 202603071 | Đào Vũ Ngọc Anh | P3 | Phụ trách script |
+| 202603053 | Nguyễn Sơn Tùng | P4 | Phụ trách hướng dẫn |
 
 ## Chia vòng
 
@@ -44,10 +44,10 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | Vai trò | Thành viên |
 | --- | --- |
-| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | |
-| Phụ trách script: `batch_checks.py`, `fix_lot.py` | |
-| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | |
-| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | |
-| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | |
+| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | Nguyễn Sơn Tùng (P4) |
+| Phụ trách script: `batch_checks.py`, `fix_lot.py` | Đào Vũ Ngọc Anh (P3) |
+| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | Trần Đức Hải (P2) |
+| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | Phạm Quang Nam (P1) |
+| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | — (Nhóm 4 người) |
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.

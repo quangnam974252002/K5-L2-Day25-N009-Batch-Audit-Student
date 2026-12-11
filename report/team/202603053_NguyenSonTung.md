@@ -1,6 +1,6 @@
 # Báo cáo cá nhân · Nguyễn Sơn Tùng
 
-- **MSSV:** `2A202603053`
+- **MSSV:** `202603053`
 - **Mã vai:** `P4`
 - **Vai trò:** Phụ trách hướng dẫn
 - **Lô Vòng 1:** `lo6`
