@@ -5,3 +5,11 @@ lo1,class,Cyclist,dz,0.1004,raise class median base toward README reference -1.5
 lo2,class,Car,dz,0.0673,raise class median base toward README reference -1.74 m,74,median_base_50m=-1.8073 m (n=57),median_base_50m=-1.7400 m (n=57),
 lo2,class,Truck,dz,0.1932,raise class median base toward README reference -1.65 m,3,median_base_50m=-1.8432 m (n=2),median_base_50m=-1.6499 m (n=2),
 lo2,class,Bus,dz,0.0835,raise class median base toward README reference -1.73 m,3,median_base_50m=-1.8135 m (n=1),median_base_50m=-1.7300 m (n=1),
+lo5,class,Car,manual_edit,36,geometry fields differ on retained pp_id records in lo5_fixed.json,36,123 Car in prelabel; compare by pp_id,61 Car in fixed export; 36 retained boxes edited,pending
+lo5,class,Cyclist,manual_edit,8,geometry fields differ on retained pp_id records in lo5_fixed.json,8,49 Cyclist in prelabel; compare by pp_id,26 Cyclist in fixed export; 8 retained boxes edited,pending
+lo5,class,Pedestrian,manual_edit,2,geometry fields differ on retained pp_id records in lo5_fixed.json,2,10 Pedestrian in prelabel; compare by pp_id,3 Pedestrian in fixed export; 2 retained boxes edited,pending
+lo5,class,Car,remove,63,records present in prelabel but absent from lo5_fixed.json by pp_id,63,123 Car in prelabel,61 Car in fixed export,pending
+lo5,class,Cyclist,remove,23,records present in prelabel but absent from lo5_fixed.json by pp_id,23,49 Cyclist in prelabel,26 Cyclist in fixed export,pending
+lo5,class,Pedestrian,remove,7,records present in prelabel but absent from lo5_fixed.json by pp_id,7,10 Pedestrian in prelabel,3 Pedestrian in fixed export,pending
+lo5,class,Car,add,1,record present in lo5_fixed.json with a pp_id absent from prelabel,1,0 added Car records,1 added Car record,pending
+lo5,class,Bus,add,1,record present in lo5_fixed.json with a pp_id absent from prelabel,1,0 Bus in prelabel,1 Bus in fixed export,pending
