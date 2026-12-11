@@ -5,3 +5,5 @@ lo1,class,Cyclist,dz,0.1004,raise class median base toward README reference -1.5
 lo2,class,Car,dz,0.0673,raise class median base toward README reference -1.74 m,74,median_base_50m=-1.8073 m (n=57),median_base_50m=-1.7400 m (n=57),
 lo2,class,Truck,dz,0.1932,raise class median base toward README reference -1.65 m,3,median_base_50m=-1.8432 m (n=2),median_base_50m=-1.6499 m (n=2),
 lo2,class,Bus,dz,0.0835,raise class median base toward README reference -1.73 m,3,median_base_50m=-1.8135 m (n=1),median_base_50m=-1.7300 m (n=1),
+lo3,class,Cyclist,dyaw,3.1416,fix L-YAW 180-deg flip on Cyclist + clean ghost boxes in CVAT (P3),23,opposite_rate_parallel=0.70 (7/10); e2_cyc=0.39,opposite_rate_parallel=0.00 (0/2); e2_cyc=0.04; L-NONE,s05f24:p1;s03f14:p2
+lo4,class,Car,scale_l/w/h,1.10/1.21/1.14,fix L-SIZE shrunken Car (~0.85x) + clean ghost boxes in CVAT (P3),72,median_lwh=3.54x1.49x1.27 m; in43=0.00; e3=0.36,median_lwh=4.00x1.85x1.48 m; in43=0.40; e3=0.04; L-NONE,s03f52:p7;s04f07:p9
