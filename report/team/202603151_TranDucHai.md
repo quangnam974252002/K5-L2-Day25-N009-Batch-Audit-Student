@@ -2,6 +2,7 @@
 
 - **MSSV:** `202603151`
 - **Họ và tên:** Trần Đức Hải
+- **Vai trò:** Phụ trách nhật ký mở box và sửa, ngân sách mở box, báo cáo lỗi model, phiếu lỗi
 - **Mã vai:** `P2` (Phụ trách nhật ký: `audit_log.csv`, `fix_log.csv`, `model_defect_report.md`)
 - **Nhóm:** `N009` · **Lớp:** `K5-L2`
 
@@ -16,7 +17,7 @@
 | **Lô của tôi ở vòng 2 (`lo1`, `lo2`)** | `lo1` bị lỗi cả lô **`L-XY`** (lệch ngang `~(+0,4; -0,4 m)`); `lo2` không có lỗi cả lô (**`L-NONE`**). | Ở `lo1`, cả `Car` và `Cyclist` đều trượt khỏi cụm điểm LiDAR cùng một chiều (`alignment_gain=1,496` khi dịch `(-0,4; +0,4 m)`). Ở `lo2`, box khớp LiDAR và camera tốt. | Đã sửa `lo1_fixed.json`, làm sạch thêm `lo2_fixed.json` và tinh chỉnh `dz` về mốc tham chiếu, ghi đầy đủ vào `fix_log.csv`. |
 | **Lô của tôi ở vòng 3 (`lo6`)** | Sau sửa, `lo6_fixed.json` đã hạ đáy box sát mặt đất, hết lỗi cả lô `L-Z` (`L-NONE`). | Trước sửa `Car dz_ground=+0,52 m` (`e2=77,8%`), `Cyclist +0,55 m`; sau sửa `lo6_fixed.json` giảm còn `+0,21 m` và `+0,05 m`, view bên trên CVAT khớp mặt đường. | Đưa `lo6_fixed.json` vào rút mẫu QC độc lập 60 box (`seed = N009`). |
 | **Một cảnh báo của script mà tôi cho là nhầm** | Cảnh báo `L-Z` của bản starter trên `lo1` (`Cyclist -1,18 m`), thực chất `lo1` bị lệch ngang `L-XY` khiến vòng lấy mặt đất cục bộ bị ảnh hưởng. | Khi soi trực tiếp `lo1` ở Vòng 2 thấy box bị dịch ngang trên mặt bằng chứ không bay lơ lửng như `lo6`. | Dùng `batch_checks.py` bản nâng cấp (đo `base - ground_z` + `alignment_gain`) đã tách rõ `lo1: L-XY` và `lo6: L-Z`. |
-| **Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa** | Một số box `Car` ở `lo1` tưởng chỉ lệch nhẹ nhưng khi xoay góc nhìn BEV và camera thấy cả khung xe trượt ngang ~`0,5 m` khỏi thân xe thật. | Điểm LiDAR của cản xe bị cắt ra ngoài khung cuboid `lo1` (`s01f29:p5`, `s03f21:p10`). | Sửa dịch ngang toàn lô và kiểm lại bằng `batch_report_sau_sua.json`. |
+| **Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa** | Một số box `Car` ở `lo4` nằm trong vùng biên Bảng 4.3 (chưa bị cờ `E3`) nhưng khi soi LiDAR + camera vẫn bị bóp ngắn/hẹp so với thân xe thật, và một vài xe lớn bị gắn nhầm `Car` thay vì `Bus`/`Truck`. | Ví dụ ở `lo4` (`s03f52:p42`, `s04f07:p9`), cụm điểm cản trước/sau và nóc xe vượt ra ngoài khung box pre-label `0,3–0,5 m`. | Phóng lại kích thước sát cụm điểm LiDAR, phân loại lại `Bus`/`Truck` và ghi vào phiếu lỗi `TK-1.md`. |
 
 **Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:**
 Sau khi tổng hợp `audit_log.csv` (`32/40` lượt) và đối chiếu Day 24, tôi nhận ra nếu không ghi log ngay lúc mở box thì rất dễ mất kiểm soát ngân sách; việc khóa quy trình ghi `audit_log.csv` + `fix_log.csv` song song từng vòng giúp đối chiếu ngược mọi quyết định rất minh bạch.
