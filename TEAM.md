@@ -11,7 +11,10 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| 2A202603111 | Phạm Quang Nam | P1 | Phụ trách QC |
+| 2A202603151 | Trần Đức Hải | P2 | Phụ trách hướng dẫn |
+| 2A202603071 | Đào Vũ Ngọc Anh | P3 | Phụ trách script |
+| 2A202603053 | Nguyễn Sơn Tùng | P4 | Phụ trách hướng dẫn |
 
 ## Chia vòng
 
