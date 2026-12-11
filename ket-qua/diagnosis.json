@@ -1,0 +1,82 @@
+{
+  "group": "N009",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "all",
+      "fix": {
+        "dx": -0.4,
+        "dy": 0.4
+      },
+      "evidence": "batch_rule_xy: dich (-0.4, +0.4) m tang diem LiDAR trong box +49.6% (28735 -> 42977, gain=1.496), trong khi lo2/lo3/lo5/lo6 dat cuc dai tai (0,0); sau sua lo1_fixed.json het co L-NONE, e2 Car giam 35%->10%",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "khong co chi so nao vuot nguong (gain=1.000, dz_ground Car +0.08 m, lwh Car 4.39x1.83x1.56 m khop VF, Cyclist nguoc huong 0%); da lam sach them trong lo2_fixed.json, sau sua L-NONE",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 4,
+      "final_file": "lo2_fixed.json"
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.1416
+      },
+      "evidence": "batch_rule_yaw: 7/10 (70%) cap Cyclist-Car song song trong 8 m quay nguoc >135 deg; soi CVAT va camera xac nhan Cyclist dao dau 180 deg; sau sua lo3_fixed.json ty le nguoc huong giam 70%->0%, L-NONE",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.15,
+        "scale_w": 1.17,
+        "scale_h": 1.18
+      },
+      "evidence": "batch_rule_size: Car (n=135) trung vi 3.54x1.49x1.27 m, 0% trong Bang 4.3, e3=35.6% (bi thu nho ~0.85x so voi 5 lo con lai); sau sua lo4_fixed.json Car dat 4.00x1.85x1.48 m, e3 giam 35.6%->4%, L-NONE",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "khong co loi ca lo (Car dz_ground +0.14 m, in43=69%, e3=0%, gain=1.000, Cyclist nguoc huong 23%); da lam sach box ma trong lo5_fixed.json, sau sua L-NONE (Car in43=77%, e2=10%)",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 4,
+      "final_file": "lo5_fixed.json"
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "all",
+      "fix": {
+        "dz": -0.52
+      },
+      "evidence": "batch_rule_base: toan bo box bay cao hon mat dat (Car median_dz_ground=+0.518 m, e2=77.8%; Cyclist +0.555 m, e2=71.4%; Ped +0.873 m, e2=80%); sau sua lo6_fixed.json het co L-NONE (Car dz=+0.21 m, Cyclist +0.05 m)",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 6,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}
