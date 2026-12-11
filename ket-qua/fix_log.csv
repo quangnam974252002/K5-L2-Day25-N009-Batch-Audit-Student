@@ -1,8 +1,8 @@
 ﻿lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
-lo1,class,Car,dz,0.0401,raise class median base toward README reference -1.74 m,62,median_base_50m=-1.7801 m (n=60),median_base_50m=-1.7400 m (n=60),s04f15:p2
+lo1,class,Car,dz,0.0401,raise class median base toward README reference -1.74 m,62,median_base_50m=-1.7801 m (n=60),median_base_50m=-1.7400 m (n=60),
 lo1,class,Truck,dz,0.1838,raise class median base toward README reference -1.65 m,1,median_base_50m=-1.8338 m (n=1),median_base_50m=-1.6500 m (n=1),
-lo1,class,Cyclist,dz,0.1004,raise class median base toward README reference -1.56 m,10,median_base_50m=-1.6604 m (n=10),median_base_50m=-1.5600 m (n=10),s05f10:p3
-lo2,class,Car,dz,0.0673,raise class median base toward README reference -1.74 m,74,median_base_50m=-1.8073 m (n=57),median_base_50m=-1.7400 m (n=57),s04f32:p2
+lo1,class,Cyclist,dz,0.1004,raise class median base toward README reference -1.56 m,10,median_base_50m=-1.6604 m (n=10),median_base_50m=-1.5600 m (n=10),
+lo2,class,Car,dz,0.0673,raise class median base toward README reference -1.74 m,74,median_base_50m=-1.8073 m (n=57),median_base_50m=-1.7400 m (n=57),
 lo2,class,Truck,dz,0.1932,raise class median base toward README reference -1.65 m,3,median_base_50m=-1.8432 m (n=2),median_base_50m=-1.6499 m (n=2),
 lo2,class,Bus,dz,0.0835,raise class median base toward README reference -1.73 m,3,median_base_50m=-1.8135 m (n=1),median_base_50m=-1.7300 m (n=1),
 lo5,class,Car,manual_edit,36,geometry fields differ on retained pp_id records in lo5_fixed.json,36,123 Car in prelabel; compare by pp_id,61 Car in fixed export; 36 retained boxes edited,
@@ -15,5 +15,3 @@ lo5,class,Car,add,1,record present in lo5_fixed.json with a pp_id absent from pr
 lo5,class,Bus,add,1,record present in lo5_fixed.json with a pp_id absent from prelabel,1,0 Bus in prelabel,1 Bus in fixed export,
 lo3,class,Cyclist,dyaw,3.1416,fix L-YAW 180-deg flip on Cyclist + clean ghost boxes in CVAT (P3),23,opposite_rate_parallel=0.70 (7/10); e2_cyc=0.39,opposite_rate_parallel=0.00 (0/2); e2_cyc=0.04; L-NONE,s05f24:p1;s03f14:p2
 lo4,class,Car,scale_l/w/h,1.10/1.21/1.14,fix L-SIZE shrunken Car (~0.85x) + clean ghost boxes in CVAT (P3),72,median_lwh=3.54x1.49x1.27 m; in43=0.00; e3=0.36,median_lwh=4.00x1.85x1.48 m; in43=0.40; e3=0.04; L-NONE,s03f52:p7;s04f07:p9
-lo1,all,all,dx/dy,-0.4/+0.4 m,fix L-XY shift from LiDAR scan,82,points_in=28735; gain=1.000,points_in=42977; gain=1.496; L-NONE,s04f15:p2;s05f10:p3
-lo6,all,all,dz,-0.52 m,fix L-Z whole-lot height offset,192,Car dz=+0.518 m; Cyclist=+0.555 m,Car dz=+0.21 m; Cyclist=+0.05 m; L-NONE,s03f57:p2;s04f39:p3
