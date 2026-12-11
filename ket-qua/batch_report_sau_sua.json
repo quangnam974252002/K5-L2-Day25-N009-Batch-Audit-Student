@@ -1,0 +1,63 @@
+[
+  {
+    "lot": "lo1",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo2",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo3",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo4",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "median_base_car": -1.23,
+      "n_car": 128,
+      "median_dz_ground_car": 0.518,
+      "e2_rate_car": 0.778,
+      "n_ground_car": 117,
+      "ref_car": -1.74,
+      "suggested_dz_car": -0.518,
+      "median_base_cyclist": -0.89,
+      "n_cyclist": 59,
+      "median_dz_ground_cyclist": 0.555,
+      "e2_rate_cyclist": 0.714,
+      "n_ground_cyclist": 56,
+      "ref_cyclist": -1.56,
+      "suggested_dz_cyclist": -0.555,
+      "median_base_pedestrian": -0.852,
+      "n_pedestrian": 5,
+      "median_dz_ground_pedestrian": 0.873,
+      "e2_rate_pedestrian": 0.8,
+      "n_ground_pedestrian": 5,
+      "flagged_classes": [
+        "Car",
+        "Cyclist"
+      ]
+    },
+    "rule": "batch_rule_base"
+  }
+]

@@ -2,18 +2,22 @@
   {
     "lot": "lo1",
     "flag": true,
-    "type": "L-Z",
+    "type": "L-XY",
     "evidence": {
-      "median_base_car": -1.627,
-      "n_car": 141,
-      "median_base_cyclist": -1.183,
-      "n_cyclist": 69,
-      "ref_cyclist": -1.56,
-      "median_base_pedestrian": -1.14,
-      "n_pedestrian": 9,
-      "ref_pedestrian": -1.46
+      "n_pts_in_car": 111,
+      "median_dx_in_car": 0.162,
+      "median_dy_in_car": 0.025,
+      "n_pts_in_cyclist": 59,
+      "median_dx_in_cyclist": 0.211,
+      "median_dy_in_cyclist": -0.231,
+      "base_points_in": 28735,
+      "best_points_in": 42977,
+      "alignment_gain": 1.496,
+      "suggested_dx": -0.4,
+      "suggested_dy": 0.4,
+      "shift_norm_m": 0.566
     },
-    "rule": "batch_rule_base"
+    "rule": "batch_rule_xy"
   },
   {
     "lot": "lo2",
@@ -24,32 +28,58 @@
   {
     "lot": "lo3",
     "flag": true,
-    "type": "L-Z",
+    "type": "L-YAW",
     "evidence": {
-      "median_base_car": -1.719,
-      "n_car": 138,
-      "median_base_cyclist": -1.546,
-      "n_cyclist": 38,
-      "median_base_pedestrian": -1.73,
-      "n_pedestrian": 7,
-      "ref_pedestrian": -1.46
+      "n_cyclist_car_pairs_8m": 17,
+      "n_opposite_gt135": 7,
+      "opposite_rate_all": 0.412,
+      "n_parallel_pairs": 10,
+      "opposite_rate_parallel": 0.7,
+      "median_yaw_diff_deg": 107.9,
+      "note": "Can xac nhan bang anh camera it nhat 2 lan",
+      "suggested_dyaw_rad": 3.1416
     },
-    "rule": "batch_rule_base"
+    "rule": "batch_rule_yaw"
   },
   {
     "lot": "lo4",
     "flag": true,
-    "type": "L-Z",
+    "type": "L-SIZE",
     "evidence": {
-      "median_base_car": -1.699,
       "n_car": 135,
-      "median_base_cyclist": -1.139,
+      "median_lwh_car": [
+        3.54,
+        1.486,
+        1.274
+      ],
+      "in_table_43_car": 0.0,
+      "e3_rate_car": 0.356,
+      "suggested_scale_car_vs_vf": [
+        1.249,
+        1.211,
+        1.217
+      ],
       "n_cyclist": 30,
-      "ref_cyclist": -1.56,
-      "median_base_pedestrian": -1.567,
-      "n_pedestrian": 5
+      "median_lwh_cyclist": [
+        1.901,
+        0.684,
+        1.769
+      ],
+      "in_table_43_cyclist": 0.967,
+      "e3_rate_cyclist": 0.0,
+      "n_pedestrian": 5,
+      "median_lwh_pedestrian": [
+        0.841,
+        0.757,
+        1.743
+      ],
+      "in_table_43_pedestrian": 0.6,
+      "e3_rate_pedestrian": 0.2,
+      "flagged_classes": [
+        "Car"
+      ]
     },
-    "rule": "batch_rule_base"
+    "rule": "batch_rule_size"
   },
   {
     "lot": "lo5",
@@ -64,13 +94,27 @@
     "evidence": {
       "median_base_car": -1.23,
       "n_car": 128,
+      "median_dz_ground_car": 0.518,
+      "e2_rate_car": 0.778,
+      "n_ground_car": 117,
       "ref_car": -1.74,
+      "suggested_dz_car": -0.518,
       "median_base_cyclist": -0.89,
       "n_cyclist": 59,
+      "median_dz_ground_cyclist": 0.555,
+      "e2_rate_cyclist": 0.714,
+      "n_ground_cyclist": 56,
       "ref_cyclist": -1.56,
+      "suggested_dz_cyclist": -0.555,
       "median_base_pedestrian": -0.852,
       "n_pedestrian": 5,
-      "ref_pedestrian": -1.46
+      "median_dz_ground_pedestrian": 0.873,
+      "e2_rate_pedestrian": 0.8,
+      "n_ground_pedestrian": 5,
+      "flagged_classes": [
+        "Car",
+        "Cyclist"
+      ]
     },
     "rule": "batch_rule_base"
   }
